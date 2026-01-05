@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "238735834467",
+    "firebase_url": "https://hostelfyp-87807-default-rtdb.firebaseio.com",
+    "project_id": "hostelfyp-87807",
+    "storage_bucket": "hostelfyp-87807.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:238735834467:android:a30cd5df3df69a4de7e756",
+        "android_client_info": {
+          "package_name": "com.example.hostelpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBA8edlNrnyQh5H_Ghlr1xQ4SZ49uWfGl4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
